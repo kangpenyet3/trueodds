@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background: #0a0e14;
+  color: #e5e7eb;
+}
+
+/* wallet-adapter modal dark tweaks */
+.wallet-adapter-modal-wrapper {
+  background: #111827 !important;
+}
+.wallet-adapter-button {
+  background: #1f2937 !important;
+  color: #e5e7eb !important;
+}
+.wallet-adapter-button:hover {
+  background: #374151 !important;
+}
